@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahil | Premium Vadodara Real Estate</title>
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark: #0a0a0a;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Playfair Display', serif; }
+
+        body {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://unsplash.com'); /* Luxury Villa Background */
+            background-size: cover;
+            background-attachment: fixed;
+            color: var(--white);
+            overflow-x: hidden;
+        }
+
+        .container {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeIn 1.5s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid var(--gold);
+            margin-bottom: 20px;
+            /* Placeholder for Sahil's face from the Instagram logo */
+            background: url('https://fbcdn.net...') center/cover;
+            transition: transform 0.5s ease;
+        }
+
+        .profile-pic:hover { transform: scale(1.1); }
+
+        h1 { font-size: 3.5rem; letter-spacing: 5px; text-transform: uppercase; margin-bottom: 10px; }
+        
+        .tagline {
+            color: var(--gold);
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+        }
+
+        .cta-button {
+            padding: 15px 40px;
+            border: 1px solid var(--gold);
+            background: transparent;
+            color: var(--gold);
+            text-decoration: none;
+            transition: all 0.4s ease;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .cta-button:hover {
+            background: var(--gold);
+            color: var(--dark);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 50px;
+            margin-top: 50px;
+            max-width: 800px;
+        }
+
+        .stat-box h3 { color: var(--gold); font-size: 1.5rem; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="profile-pic"></div>
+        <h1>Explore Property With Sahil</h1>
+        <p class="tagline">DEFINING LUXURY ACROSS VADODARA</p>
+        
+        <div class="info-grid">
+            <div class="stat-box">
+                <h3>Direct</h3>
+                <p>No Brokerage</p>
+            </div>
+            <div class="stat-box">
+                <h3>Trusted</h3>
+                <p>Property Reviews</p>
+            </div>
+            <div class="stat-box">
+                <h3>Local</h3>
+                <p>Vadodara Expert</p>
+            </div>
+        </div>
+
+        <div style="margin-top: 50px;">
+            <a href="https://instagram.com/explore_property_with_sahil" class="cta-button">View Portfolio</a>
+        </div>
+    </div>
+
+</body>
+          </html>
+
